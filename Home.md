@@ -1,6 +1,9 @@
 【服务诞生原因】功能测试人员、开发人员均使用postman进行接口测试，但postman自身无法对mongoDB数据库进行操作，为了方便测试人员使用postman，进行接口自动化测试时，可以调用操作数据库清除测试数据，由此诞生express-mongodb-restfulAPI。
 
 ![](http://thyrsi.com/t6/613/1542872374x1822611383.jpg)
+====Version 版本
+
+V1.0.0
 
 ====Environment 环境依赖
 
