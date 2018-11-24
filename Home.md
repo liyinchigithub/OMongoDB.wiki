@@ -1,6 +1,11 @@
+# Welcome to express-mongodb-restfulAPI wiki
+
+
+
 【服务诞生原因】功能测试人员、开发人员均使用postman进行接口测试，但postman自身无法对mongoDB数据库进行操作，为了方便测试人员使用postman，进行接口自动化测试时，可以调用操作数据库清除测试数据，由此诞生express-mongodb-restfulAPI。
 
 ![](http://thyrsi.com/t6/613/1542872374x1822611383.jpg)
+
 ====Version 版本
 
 V1.0.0
@@ -46,18 +51,7 @@ https://jingyan.baidu.com/article/6b1823098bdd9fba59e1597a.html
 
 -------中文
 
-1. 功能   创建数据库
-
-请求方法：POST
-
-请求地址：http://127.0.0.1:8004/mongoDB_demo/CreateDB/
-
-请求body：{
-	"db_url":"mongodb://localhost:27017/",
-	"db_name":"Express_API_DB3"
-}
-
-2. 功能   创建集合
+1. 功能   创建集合
 
 请求方法：POST
 
@@ -69,7 +63,7 @@ https://jingyan.baidu.com/article/6b1823098bdd9fba59e1597a.html
 	"collection_name":"Express_API_Collection1"
 }
 
-3. 功能   删除数据库集合中的数据
+2. 功能   删除数据库集合中的数据
 
 请求方法：DELETE
 
@@ -85,7 +79,7 @@ https://jingyan.baidu.com/article/6b1823098bdd9fba59e1597a.html
 		}
 }
 
-4. 功能   删除集合
+3. 功能   删除集合
 
 请求方法：DELETE
 
@@ -97,7 +91,7 @@ https://jingyan.baidu.com/article/6b1823098bdd9fba59e1597a.html
 	"collection_name":"Express_API_Collection5"
 }
 
-5. 功能   插入数据到数据库集合中
+4. 功能   插入数据到数据库集合中
 
 请求方法：PUT
 
@@ -113,7 +107,7 @@ https://jingyan.baidu.com/article/6b1823098bdd9fba59e1597a.html
 		}
 }
 
-6. 功能   查询数据库集合中的数据
+5. 功能   查询数据库集合中的数据
 
 请求方法：POST
 
@@ -125,7 +119,7 @@ https://jingyan.baidu.com/article/6b1823098bdd9fba59e1597a.html
 		"collection_name":"Express_API_Collection1"
 }
 
-7. 功能   查询数据库集合中的数据
+6 功能   查询数据库集合中的数据
 
 请求方法：GET
 
@@ -138,26 +132,16 @@ db_name数据库名称
 collection_name集合名称
 
 
+7.备注
+如果你的mongoDB设置了账号密码，url参数可以使用此格式：
+
+mongoose.connect('mongodb://账号:密码@localhost:27017/');
+
 ====V1.0.0 Version update
 
 -------English
 
-1. New features to create the database
-
-Request method: POST
-
-Request address: http://127.0.0.1:8004/mongoDB_demo/CreateDB/
-
-The request body: {
-
-"Db_url" : "mongo: / / localhost: 27017 /",
-
-Db_name: "Express_API_DB3"
-
-}
-
-
-2. New features to create collections
+1. New features to create collections
 
 Request method: POST
 
@@ -174,7 +158,7 @@ Db_name: "Express_API_DB",
 }
 
 
-3. The new function to delete data in a database collection
+2. The new function to delete data in a database collection
 
 Request method: DELETE
 
@@ -199,7 +183,7 @@ Db_name: "Express_API_DB",
 }
 
 
-4. The new feature collection
+3. The new feature collection
 
 Request method: DELETE
 
@@ -216,7 +200,7 @@ Db_name: "Express_API_DB",
 }
 
 
-5. New function to insert data to the database in the collection
+4. New function to insert data to the database in the collection
 
 Request method: PUT
 
@@ -241,7 +225,7 @@ Db_name: "Express_API_DB",
 }
 
 
-6. New functions query the database data in a collection
+5. New functions query the database data in a collection
 
 Request method: POST
 
@@ -258,7 +242,7 @@ Db_name: "Express_API_DB",
 }
 
 
-7. New functions query the database data in a collection
+6. New functions query the database data in a collection
 
 Request method: GET
 
@@ -269,4 +253,10 @@ Request parameters:
 Db_name database name
 
 Collection_name collection name
+
+7. Note
+
+If your mongoDB has set the account password, the url parameter can use this format:
+
+mongoose.connect('mongodb://username:password@localhost:27017/');
 
